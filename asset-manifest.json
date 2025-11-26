@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/myTodo-react-app/static/css/main.4607598b.css",
+    "main.js": "/myTodo-react-app/static/js/main.83616fbb.js",
+    "static/js/453.7c2f868a.chunk.js": "/myTodo-react-app/static/js/453.7c2f868a.chunk.js",
+    "index.html": "/myTodo-react-app/index.html",
+    "main.4607598b.css.map": "/myTodo-react-app/static/css/main.4607598b.css.map",
+    "main.83616fbb.js.map": "/myTodo-react-app/static/js/main.83616fbb.js.map",
+    "453.7c2f868a.chunk.js.map": "/myTodo-react-app/static/js/453.7c2f868a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4607598b.css",
+    "static/js/main.83616fbb.js"
+  ]
+}
